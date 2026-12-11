@@ -1,0 +1,26 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Cvar Set",
+	"Description": "Data-driven console variable collections that also apply in packaged builds. Provides a Cvar Applier actor, an applier component and Blueprint nodes to apply a collection at runtime.",
+	"Category": "Rendering",
+	"CreatedBy": "",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.8.0",
+	"EnabledByDefault": true,
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "CvarSet",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

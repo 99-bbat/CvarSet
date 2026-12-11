@@ -1,0 +1,23 @@
+# Unreal Engine build artifacts
+Intermediate/
+Binaries/*/*.pdb
+Binaries/*/*.target
+Saved/
+DerivedDataCache/
+Build/
+
+# IDE / generated
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

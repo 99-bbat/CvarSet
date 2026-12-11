@@ -1,0 +1,9 @@
+# Normalize text files to LF, keep Unreal binaries binary
+* text=auto eol=lf
+
+*.uasset binary
+*.umap binary
+*.dll binary
+*.pdb binary
+*.png binary
+*.jpg binary
