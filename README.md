@@ -6,6 +6,8 @@
 - 数据驱动：一个 `UDataAsset` 存 `名字 + 值`，运行期走 `IConsoleManager` 直接写入，**Shipping 里同样有效**
 - 附带 Actor / 组件 / 蓝图节点，以及三档画质预设 + 可跑的示例关卡
 
+![Demo_CvarSet 演示关卡（含 flipbook 彩蛋）](Docs/Demo_CvarSet.jpg)
+
 ## 安装
 
 1. 把整个 `CvarSet` 目录放进 `<你的工程>/Plugins/`（没有 `Plugins` 目录就新建一个）；
